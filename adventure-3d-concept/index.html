@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astra | Adventure Travel</title>
+    <meta name="description" content="Embark on extraordinary journeys with Astra. Experience the world like never before with our immersive adventure travel packages.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 3D Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Astra<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <button class="cta-btn text-sm">Book Journey</button>
+    </nav>
+
+    <!-- Main Content Overlay -->
+    <main class="content-wrapper">
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">Redefine Your Boundaries</span>
+                <h1 class="hero-title">Discover The<br><span class="gradient-text">Blue Planet</span></h1>
+                <p class="hero-subtitle">Immersive travel experiences curated for the modern explorer. Journey to the world's most breathtaking untouched landscapes.</p>
+                <div class="hero-actions">
+                    <button class="primary-btn">Explore Destinations</button>
+                    <button class="play-btn">
+                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                        </svg>
+                        Watch Reel
+                    </button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll to Explore</span>
+            </div>
+        </section>
+
+        <!-- Featured Destinations -->
+        <section class="destinations-section" id="destinations">
+            <div class="section-header">
+                <h2>Featured Expeditions</h2>
+                <p>Curated journeys to the edge of the world.</p>
+            </div>
+            
+            <div class="cards-container">
+                <div class="glass-card element-to-animate">
+                    <div class="card-image bg-ocean"></div>
+                    <div class="card-content">
+                        <h3>Deep Ocean Trench</h3>
+                        <p>Explore the mysteries of the Mariana Trench in our state-of-the-art submersibles.</p>
+                        <a href="#" class="card-link">View Details &rarr;</a>
+                    </div>
+                </div>
+                <div class="glass-card element-to-animate" style="transition-delay: 0.1s">
+                    <div class="card-image bg-arctic"></div>
+                    <div class="card-content">
+                        <h3>Arctic Aurora</h3>
+                        <p>Witness the spellbinding Northern Lights from an exclusive glass igloo camp.</p>
+                        <a href="#" class="card-link">View Details &rarr;</a>
+                    </div>
+                </div>
+                <div class="glass-card element-to-animate" style="transition-delay: 0.2s">
+                    <div class="card-image bg-mountain"></div>
+                    <div class="card-content">
+                        <h3>Himalayan Peaks</h3>
+                        <p>Ascend the majestic peaks with seasoned sherpas and premium basecamp amenities.</p>
+                        <a href="#" class="card-link">View Details &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Immersive Video/Parallax Section -->
+        <section class="experience-section" id="experiences">
+            <div class="experience-content">
+                <h2 class="parallax-text">Feel the Elements</h2>
+                <p class="parallax-text-sub">Our trips are not just vacations. They are transformative experiences designed to connect you deeply with nature's raw power.</p>
+                
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number">50</span>
+                        <span class="stat-label">Global Destinations</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10</span>
+                        <span class="stat-label">Extraordinary Journeys</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer id="about">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">Astra<span>.</span></div>
+                    <p>Elevating adventure travel for the bold.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
